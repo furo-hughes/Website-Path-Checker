@@ -1,0 +1,1 @@
+"""Automated test suite for website_path_checker."""
