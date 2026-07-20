@@ -431,3 +431,48 @@ Development:
 This project is licensed under the MIT License.
 
 See the `LICENSE` file for details.
+
+# Website Path Checker Python Bootstrap Installers
+
+The scripts clone `https://github.com/furo-hughes/Website-Path-Checker-PY.git`, install Git and Python where needed, create an isolated virtual environment, install the project, and run its tests when present.
+
+## Windows
+
+```powershell
+Set-ExecutionPolicy -Scope Process Bypass
+.\install-windows.ps1
+```
+
+Installation directory:
+
+```text
+%LOCALAPPDATA%\Programs\Website-Path-Checker-PY
+```
+
+## Linux
+
+```bash
+chmod +x install-linux.sh
+./install-linux.sh
+```
+
+Installation directory:
+
+```text
+${XDG_DATA_HOME:-~/.local/share}/Website-Path-Checker-PY
+```
+
+## macOS
+
+```bash
+chmod +x install-macos.sh
+./install-macos.sh
+```
+
+Installation directory:
+
+```text
+~/Library/Application Support/Website-Path-Checker-PY
+```
+
+Windows can request winget confirmation. Linux can request a sudo password. macOS can display Xcode Command Line Tools or Homebrew prompts.
